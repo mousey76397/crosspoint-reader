@@ -1,7 +1,7 @@
 [submodule "freeink-sdk"]
 	path = freeink-sdk
-	url = https://github.com/Free-Ink/freeink-sdk.git
-	branch = main
+	url = https://github.com/mousey76397/freeink-sdk.git
+	branch = diy426
 [submodule "dessen"]
 	path = dessen
 	url = https://github.com/Free-Ink/dessen.git

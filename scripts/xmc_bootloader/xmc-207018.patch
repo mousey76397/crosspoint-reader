@@ -1,0 +1,14 @@
+--- a/components/bootloader_support/bootloader_flash/src/bootloader_flash.c
++++ b/components/bootloader_support/bootloader_flash/src/bootloader_flash.c
+@@ static IRAM_ATTR bool is_xmc_chip_strict(uint32_t rdid)
+     if (vendor_id != XMC_VENDOR_ID_1) {
+         return false;
+     }
+ 
++    // Community workaround (esp-idf issue #19396): accept XMC JEDEC ID 0x207018
++    // found on some clone ESP32-S3 N16R8 modules, skipping the XMC startup flow.
++    if (mfid == 0x70 && cpid == 0x18) {
++        return true;
++    }
++
+     bool matched = false;

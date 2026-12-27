@@ -1,0 +1,2 @@
+ea7978c03e963a916d96ace41980b84fd1dcbfe44ba0dc4d739d55ed77ddf746  bootloader/bootloader_xmc_dio_40m.bin
+e051961900fc1d07fd1e0d34aabe9321f96d0005905559d46b972d9916465398  bootloader/bootloader_xmc_dio_80m.bin
