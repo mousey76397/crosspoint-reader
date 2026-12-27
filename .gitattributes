@@ -1,2 +1,5 @@
 # Preserve the original whitespace in copied license texts.
 licenses/*.txt -whitespace
+# Patch files are applied with git apply: keep their LF line endings on Windows.
+*.patch -text
+*.bin binary
